@@ -18,8 +18,8 @@ Zhiliang Zhu<sup>1</sup> · Jiazheng Huang<sup>2</sup> · Chubin Peng<sup>3</sup
 <br>
 
 [![Project Website](https://img.shields.io/badge/Project-Website-583C8C?style=for-the-badge&logo=googlechrome&logoColor=white)](https://allenzg.github.io/beyond-feature-fidelity/)
-[![Paper PDF](https://img.shields.io/badge/Paper-PDF-6F4FB0?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](docs/paper.pdf)
-[![arXiv](https://img.shields.io/badge/arXiv-Coming%20Soon-3B2763?style=for-the-badge&logo=arxiv&logoColor=white)](#-news--release-schedule)
+[![Paper PDF](https://img.shields.io/badge/Paper-PDF-6F4FB0?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://arxiv.org/pdf/2611.36966)
+[![arXiv](https://img.shields.io/badge/arXiv-2611.36966-B31B1B?style=for-the-badge&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2611.36966)
 [![Hugging Face](https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Weights-C4B0FF?style=for-the-badge&logoColor=black)](https://huggingface.co/allenzhengzz/beyond-feature-fidelity)
 [![License](https://img.shields.io/badge/License-Apache--2.0-8F72D1?style=for-the-badge)](LICENSE)
 
@@ -59,9 +59,7 @@ Feature recovery pulls corrupted visual features back toward their clean counter
 - **2026-11** — 📄 Preprint released; [project website](https://allenzg.github.io/beyond-feature-fidelity/) online.
 - **2026-11** — 💻 Training / evaluation code and configs for all four model families released.
 - **2026-11** — 🤗 LLaVA-1.5 checkpoints (recovery module + P1 / M6 / M7 readouts) released on [Hugging Face](https://huggingface.co/allenzhengzz/beyond-feature-fidelity).
-- **2026-11** — 📜 Submitted to arXiv · *identifier pending*
-
-> 🚀 **Coming soon:** the arXiv link and an updated BibTeX entry.
+- **2026-11** — 📜 Paper is on arXiv: [2611.36966](https://arxiv.org/abs/2611.36966)
 
 ## ✨ Highlights
 
@@ -207,7 +205,8 @@ python -m scripts.iclr_v2.generate_gqa_predictions --model-family llava15 \
 | Resource | Link |
 |:--|:--|
 | 🌐 Project website | [allenzg.github.io/beyond-feature-fidelity](https://allenzg.github.io/beyond-feature-fidelity/) |
-| 📄 Paper (PDF) | [`docs/paper.pdf`](docs/paper.pdf) |
+| 📜 arXiv | [2611.36966](https://arxiv.org/abs/2611.36966) |
+| 📄 Paper (PDF) | [arXiv PDF](https://arxiv.org/pdf/2611.36966) |
 | 🤗 Model weights | [allenzhengzz/beyond-feature-fidelity](https://huggingface.co/allenzhengzz/beyond-feature-fidelity) |
 | 📦 Checkpoint guide | [`docs/weights.md`](docs/weights.md) |
 | 🔬 Native CLIP follow-up | [`supplementary/native-clip`](supplementary/native-clip/README.md) |
@@ -231,7 +230,10 @@ beyond-feature-fidelity/
   title  = {Beyond Feature Fidelity: Recovery and Readout Adaptation in Multimodal Large Language Models},
   author = {Zhiliang Zhu and Jiazheng Huang and Chubin Peng and Zijie Yang and Puyue Wang and Yuquan Xue and Dawei Zhao},
   year   = {2026},
-  url    = {https://allenzg.github.io/beyond-feature-fidelity/}
+  eprint    = {2611.36966},
+  archivePrefix = {arXiv},
+  primaryClass = {cs.CV},
+  url    = {https://arxiv.org/abs/2611.36966}
 }
 ```
 
