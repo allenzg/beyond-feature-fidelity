@@ -111,7 +111,7 @@
     $('#heat-desc').textContent = DESC[pair];
   };
   if (heat) {
-    drawHeat('1,0');
+    drawHeat('3,1');
     heat.addEventListener('mousemove', e => { const c = e.target.closest('.c'); c ? showTip(c.dataset.tip, e.clientX, e.clientY) : hideTip(); });
     heat.addEventListener('mouseleave', hideTip);
     heat.addEventListener('focusin', e => { const c = e.target.closest('.c'); if (c) { const r = c.getBoundingClientRect(); showTip(c.dataset.tip, r.right, r.bottom); } });

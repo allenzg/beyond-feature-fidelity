@@ -16,9 +16,9 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap">
-<link rel="stylesheet" href="style.css?v=6">
+<link rel="stylesheet" href="style.css?v=7">
 <script>document.documentElement.classList.remove('no-js')</script>
-<script src="app.js?v=6" defer></script>
+<script src="app.js?v=7" defer></script>
 </head>
 <body>
 <a class="skip-link" href="#abstract">Skip to content</a>
@@ -86,8 +86,10 @@
     <div class="key-stats reveal">
       <div><b data-count="4">4</b><span>downstream MLLMs, LLaVA-1.5 to Qwen3.5</span></div>
       <div><b data-count="9">9</b><span>benchmarks, GQA and POPE to BLINK</span></div>
-      <div><b><span data-count="6">6</span><small>/36</small></b><span>pairs improve from recovery under a frozen readout</span></div>
+      <div><b>144</b><span>reported scores across four controlled conditions</span></div>
       <div><b><span data-count="33">33</span><small>/36</small></b><span>pairs improve once the readout adapts to recovered features</span></div>
+      <div><b>+1.79<em>pp</em></b><span>average gain from readout adaptation on recovered features</span></div>
+      <div><b>+7.20<em>pp</em></b><span>largest single gain (Qwen2.5-VL, TallyQA)</span></div>
     </div>
   </div>
   <div class="container">
@@ -116,7 +118,7 @@
         <h3>Fixed-readout utility</h3>
         <span class="q">Recovered-Frozen vs. Raw-Frozen</span>
         <p>Recovery is inserted while the clean-trained readout stays fixed. Its effect is mixed across models and benchmarks.</p>
-        <div class="meter"><b>6</b>of 36 pairs improve<div class="bar36" data-on="6"></div></div>
+        <div class="meter"><b>+1.29</b>pp best gain from recovery alone (OneVision-2, GQA)</div>
       </article>
       <article class="contribution">
         <span class="contribution-index">03</span>
@@ -124,7 +126,7 @@
         <h3>Adapted-readout utility</h3>
         <span class="q">Recovered-Adapted vs. Raw-Adapted</span>
         <p>Adapting the readout helps in most pairs, yet adapting directly to raw features is often competitive with adapting after recovery.</p>
-        <div class="meter"><b>10</b>of 36 pairs favour recovery first<div class="bar36" data-on="10"></div></div>
+        <div class="meter"><b>33</b>of 36 pairs improve after adaptation<div class="bar36" data-on="33"></div></div>
       </article>
     </div>
     <p class="fine reveal">Counts compare point estimates from the main table, not statistical significance.</p>
@@ -190,10 +192,10 @@
 
     <div class="panel reveal">
       <div class="explorer-header">
-        <div><h3>Effect map · all 36 model–benchmark pairs</h3><p id="heat-desc">Recovered-Frozen − Raw-Frozen</p></div>
+        <div><h3>Effect map · all 36 model–benchmark pairs</h3><p id="heat-desc">Recovered-Adapted − Recovered-Frozen</p></div>
         <div class="tabs" id="contrast-tabs" role="group" aria-label="Contrast">
-          <button type="button" data-pair="1,0" aria-pressed="true">Recovery, frozen</button>
-          <button type="button" data-pair="3,1" aria-pressed="false">Adapt to recovered</button>
+          <button type="button" data-pair="3,1" aria-pressed="true">Adapt to recovered</button>
+          <button type="button" data-pair="1,0" aria-pressed="false">Recovery, frozen</button>
           <button type="button" data-pair="3,2" aria-pressed="false">Recover before adapting</button>
         </div>
       </div>

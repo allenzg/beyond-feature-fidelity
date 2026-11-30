@@ -44,7 +44,7 @@ Feature recovery pulls corrupted visual features back toward their clean counter
 <tr>
 <td align="center" width="25%"><b>Downstream MLLMs</b><br><h3>4</h3><sub>LLaVA-1.5 · Qwen2.5-VL<br>Qwen3.5 · OneVision-2</sub></td>
 <td align="center" width="25%"><b>Benchmarks</b><br><h3>9</h3><sub>GQA · TextVQA · TallyQA · POPE · VQAv2<br>VizWiz · MMStar · BLINK · NaturalBench</sub></td>
-<td align="center" width="25%"><b>Recovery, frozen readout</b><br><h3>6 / 36</h3><sub>model–benchmark pairs improve</sub></td>
+<td align="center" width="25%"><b>Readout adaptation</b><br><h3>+1.79 pp</h3><sub>average gain on recovered features<br>(up to +7.20 pp)</sub></td>
 <td align="center" width="25%"><b>Readout adapted to recovered</b><br><h3>33 / 36</h3><sub>model–benchmark pairs improve</sub></td>
 </tr>
 </table>
@@ -65,8 +65,9 @@ Feature recovery pulls corrupted visual features back toward their clean counter
 
 ## ✨ Highlights
 
-- 🧬 **Fidelity ≠ utility.** Recovery raises feature similarity, yet under a clean-trained readout it improves only **6 / 36** model–benchmark pairs.
-- 🔧 **The readout decides.** Adapting the readout to the *same* recovered features improves **33 / 36** pairs (LLaVA-1.5 GQA: 58.82 → 59.67).
+- 🧬 **Fidelity ≠ utility.** Recovery raises feature similarity; the reliable prediction gains come from adapting the readout.
+- 🔧 **The readout decides.** Adapting the readout to the *same* recovered features improves **33 / 36** pairs, by **+1.79 pp** on average and up to **+7.20 pp** (Qwen2.5-VL, TallyQA).
+- 📈 **Consistent across models.** Raw-feature adaptation also improves **34 / 36** pairs over the frozen baseline.
 - ⚖️ **Recovery is often optional.** Adapting directly to raw features matches or beats recovery-then-adapt in **26 / 36** pairs.
 - 🧪 **Not just distribution matching.** A clean-only continuation control reaches 59.35, short of the 59.67 from mixed clean + corrupted adaptation.
 - 📏 **Three measurements.** We recommend reporting feature fidelity, fixed-readout utility and adapted-readout utility separately.
@@ -200,18 +201,6 @@ python -m scripts.iclr_v2.generate_gqa_predictions --model-family llava15 \
 - The included evaluation launcher covers GQA. The nine-benchmark table is transcribed from the manuscript.
 
 </details>
-
-## 👥 Authors
-
-| Author | Affiliation | Role |
-|:--|:--|:--|
-| Zhiliang Zhu | Harbin Engineering University | First author |
-| Jiazheng Huang | South China Normal University | Author |
-| Chubin Peng | Heilongjiang University of Science and Technology | Author |
-| Zijie Yang | Sun Yat-sen University | Author |
-| Puyue Wang | University of Auckland | Author |
-| Yuquan Xue | Nanyang Technological University | Author |
-| Dawei Zhao | Harbin Engineering University | Corresponding author ‡ |
 
 ## 📁 About This Repository
 
