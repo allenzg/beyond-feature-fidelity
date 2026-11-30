@@ -8,7 +8,7 @@
 
 *Better features — better predictions? A controlled study of what recovery and readout adaptation each contribute.*
 
-Zhiliang Zhu<sup>1</sup> · Jiazheng Huang<sup>2</sup> · Chubin Peng<sup>3</sup> · Zijie Yang<sup>4</sup> · Puyue Wang<sup>5</sup> · Yuquan Xue<sup>6</sup> · Dawei Zhao<sup>1,‡</sup>
+[Zhiliang Zhu](https://github.com/SKY-Zhu-91)<sup>1</sup> · Jiazheng Huang<sup>2</sup> · Chubin Peng<sup>3</sup> · Zijie Yang<sup>4</sup> · Puyue Wang<sup>5</sup> · Yuquan Xue<sup>6</sup> · Dawei Zhao<sup>1,‡</sup>
 
 <sup>1</sup>Harbin Engineering University · <sup>2</sup>South China Normal University · <sup>3</sup>Heilongjiang University of Science and Technology<br>
 <sup>4</sup>Sun Yat-sen University · <sup>5</sup>University of Auckland · <sup>6</sup>Nanyang Technological University
